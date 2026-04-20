@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Praktikum</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<button onclick="toggleDark()">Dark Mode</button>
+
+<h1>Belajar Web Dasar - Kelas 4A</h1>
+
+<div class="card">
+    <p>Ini adalah halaman praktikum pertama untuk belajar Web Dasar</p>
+</div>
+
+<img id="foto" src="" style="display:none;">
+<p id="namaFoto"></p>
+
+<div id="modal" onclick="tutupModal()">
+    <img id="modalImg">
+</div>
+
+<div class="card">
+    <h2>Data Mahasiswa 4A</h2>
+
+    <input type="text" id="search" placeholder="Cari nama..." onkeyup="cariNama()">
+
+    <table>
+        <tr>
+            <th>No</th>
+            <th>Nama</th>
+            <th>Kelas</th>
+            <th>Mata Kuliah</th>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td class="klik" onclick="gantiFoto('samie.jpeg','Samie Al Fauzan', this)">Samie Al Fauzan</td>
+            <td>4A</td>
+            <td>Pemrograman WEB</td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td class="klik" onclick="gantiFoto('rizal.jpeg','Rizal Mazid', this)">Rizal Mazid</td>
+            <td>4A</td>
+            <td>Pemrograman WEB</td>
+        </tr>
+
+        <tr>
+            <td>3</td>
+            <td class="klik" onclick="gantiFoto('ghaiyyas.jpeg','Ghaiyyas Faizi', this)">Ghaiyyas Faizi</td>
+            <td>4A</td>
+            <td>Pemrograman WEB</td>
+        </tr>
+
+        <tr>
+            <td>4</td>
+            <td class="klik" onclick="gantiFoto('putra.jpeg','Mochamad Putra Nurhadi', this)">Mochamad Putra Nurhadi</td>
+            <td>4A</td>
+            <td>Pemrograman WEB</td>
+        </tr>
+
+        <tr>
+            <td>5</td>
+            <td class="klik" onclick="gantiFoto('yunan.jpeg','Yunan Ardian', this)">Yunan Ardian</td>
+            <td>4A</td>
+            <td>Pemrograman WEB</td>
+        </tr>
+        
+    </table>
+</div>
+
+<button id="topBtn" onclick="scrollTopPage()">↑</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
